@@ -1,0 +1,12 @@
+{% load static %}
+<html>
+	<img src="{% static 'dog.jpg' %}">
+  <head><title>Home</title></head>
+  <body>
+    <h1>Hello Repl.it</h1>
+  <form action="" method="post">
+    {% csrf_token %}
+  feet: <input type="text" name="feet" id="feet"/> <input type="submit"/>
+  </form>
+  </body>
+</html>
